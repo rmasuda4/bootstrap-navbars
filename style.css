@@ -1,13 +1,21 @@
-/* Custom Navbar Styles */
-.navbar {
-  background-color: #133B40 !important;
+/* ============ Navbar 2: Morning Brew styles ============ */
+.nav-item {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 2px;
+  padding-bottom: 0.5rem;
+  color: #E33E19;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 300;
+  font-size: 18px;
+  cursor: pointer !important;
 }
 
-.navbar a,
-.navbar button {
-  color: white;
+.nav-item:hover {
+  color: #c02d10; /* darker shade on hover */
 }
 
-.navbar a:hover {
-  color: #ddd;
+.active {
+  padding-top: 0px;
+  color: black;
 }
