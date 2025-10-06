@@ -19,3 +19,28 @@
   padding-top: 0px;
   color: black;
 }
+
+/* ============ Navbar 3: Buzz's styles ============ */
+.container-fluid .nav h4 {
+  color: white !important;
+  font-family: 'Helvetica Neue', Arial, sans-serif !important;
+  font-weight: 400 !important;
+  font-size: 18px !important; /* Increased back to 18px */
+  cursor: pointer !important;
+  white-space: nowrap !important;
+}
+
+.container-fluid .nav h4:hover {
+  text-decoration: underline;
+}
+
+.container-fluid .nav {
+  flex-wrap: nowrap !important;
+  align-items: center !important; /* Vertically align items */
+}
+
+.bi-cart {
+  color: white;
+  cursor: pointer;
+  font-size: 1.8rem !important; /* Make cart icon larger to match text height */
+}
