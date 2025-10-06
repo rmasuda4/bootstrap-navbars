@@ -60,3 +60,24 @@
 .shop-link:hover {
   color: #d4b001 !important;
 }
+
+/* ============ Navbar 5: Duke's Waikiki styles ============ */
+.container-fluid[style*="#017574"] .nav-link {
+  color: white !important;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.container-fluid[style*="#017574"] .nav-link:hover {
+  opacity: 0.8;
+}
+
+.order-link {
+  color: #F1A228 !important;
+}
+
+.order-link:hover {
+  color: #d99020 !important;
+}
